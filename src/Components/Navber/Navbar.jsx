@@ -18,16 +18,16 @@ const Navbar = () => {
         tabIndex={0}
         className="menu menu-sm dropdown-content rounded-box z-1 mt-3 w-52 p-2 shadow">
         <NavLink className='py-2 px-5 rounded-lg border-transparent' to="/">Home</NavLink>
-        <NavLink className='py-2 px-5 rounded-lg border-transparent' to="/contact">Listed Books</NavLink>
+        <NavLink className='py-2 px-5 rounded-lg border-transparent' to="/listedBooks">Listed Books</NavLink>
         <NavLink className='py-2 px-5 rounded-lg border-transparent' to="/about">Pages to Read</NavLink>
       </nav>
     </div>
-    <a className="text-[28px] font-bold">BoiPoka</a>
+    <NavLink className="text-[28px] font-bold" to="/">BoiPoka</NavLink>
   </div>
   <div className="navbar-center hidden lg:flex">
     <nav className='menu menu-horizontal px-1 space-x-5 text-lg'>
         <NavLink className='py-2 px-5 rounded-lg border-transparent' to="/">Home</NavLink>
-        <NavLink className='py-2 px-5 rounded-lg border-transparent' to="/contact">Listed Books</NavLink>
+        <NavLink className='py-2 px-5 rounded-lg border-transparent' to="/listedBooks">Listed Books</NavLink>
         <NavLink className='py-2 px-5 rounded-lg border-transparent' to="/about">Pages to Read</NavLink>
     </nav>
   </div>

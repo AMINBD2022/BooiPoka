@@ -5,8 +5,8 @@ import App from './App.jsx'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom' 
 import Root from './Components/Root/Root.jsx';
 import Home from './Pages/Home/Home.jsx';
-import Contact from './Pages/ContactPage/Contact.jsx';
-import About from './Pages/About/About.jsx'
+import Contact from './Pages/ListedBooks/ListedBooks.jsx';
+import ListedBooks from './Pages/ListedBooks/ListedBooks.jsx'
 import BookDetails from './Pages/BookDetails/BookDetails.jsx'
 
 
@@ -18,8 +18,8 @@ const router = createBrowserRouter([
     element: <Root />,
     children: [
       {index : true,  element: <Home />,},
+      {path : "/listedBooks" , element : <ListedBooks/>},
       {path : "/contact" , element : <Contact></Contact>},
-      {path : "/about" , element : <About/>},
       {path : "/bookDetails/:bookId",
          element : <BookDetails/>,
         }
